@@ -18,9 +18,10 @@ Le site est entièrement statique : des pages HTML, une seule feuille de style e
 
 Seules ressources externes, chargées par les pages :
 
-- Google Fonts (Nunito, Heebo, Pacifico)
-- Font Awesome 5.15 via cdnjs
+- Google Fonts (Fraunces, Geist et Geist Mono)
 - une carte Google Maps intégrée sur la page Contact
+
+Les icônes sont des SVG écrits dans `js/main.js` : une balise `<i data-icon="arrow"></i>` est remplacée par l'icône correspondante au chargement.
 
 L'en-tête et le pied de page sont communs à toutes les pages : `js/main.js` les insère au chargement, à partir de l'attribut `data-page` de la balise `<body>`.
 
@@ -28,15 +29,15 @@ L'en-tête et le pied de page sont communs à toutes les pages : `js/main.js` le
 
 | Chemin | Rôle |
 | --- | --- |
-| `index.html` | Accueil : présentation, plats phares, étapes de réservation, avis, FAQ |
+| `index.html` | Accueil : présentation, plats phares, étapes de réservation, questions fréquentes |
 | `menu.html` | Carte du restaurant, remplie par `js/menu.js` |
 | `reservation.html` | Réservation en quatre étapes |
 | `a_propos.html`, `contact.html`, `politique_conditions.html` | Pages secondaires |
 | `css/style.css` | Feuille de style unique |
-| `js/main.js` | En-tête, pied de page, écran de chargement, animations, formulaire de contact |
+| `js/main.js` | En-tête, pied de page, icônes, apparitions au scroll, formulaire de contact |
 | `js/menu.js` | Données de la carte et onglets des catégories |
-| `js/reservation.js` | Logique de réservation : créneaux, récapitulatif, acompte, confirmation |
-| `images/` | Photos du site ; `images/menu/` contient celles des plats, par catégorie |
+| `js/reservation.js` | Logique de réservation : créneaux, récapitulatif, acompte simulé, confirmation |
+| `images/` | Photos du site ; `images/site/` contient les grandes photos optimisées en WebP et le favicon, `images/menu/` celles des plats, par catégorie |
 | `docs/captures/` | Captures d'écran du README |
 
 ## Lancer en local
@@ -58,22 +59,22 @@ Ouvrir directement `index.html` depuis le disque marche en grande partie, mais u
 | Pour changer | Où |
 | --- | --- |
 | Les plats, prix et catégories | La liste `MENU` en haut de `js/menu.js`. Chaque plat s'écrit `[image, nom, pays ou région, prix, description]`, l'image étant cherchée dans le dossier `dir` de sa catégorie. |
-| L'adresse, le téléphone, l'email, les horaires et les réseaux sociaux | La fonction `renderLayout()` de `js/main.js` (pied de page commun) |
+| L'adresse, le téléphone et les horaires | La fonction `renderLayout()` de `js/main.js` (pied de page commun) et `contact.html` |
 | Les liens du menu de navigation | La constante `NAV` de `js/main.js` |
 | L'acompte par personne, le nombre maximal de convives, les jours réservables | `DEPOSIT_PER_GUEST`, `MAX_GUESTS` et `DAYS_AHEAD` en haut de `js/reservation.js` |
 | Les créneaux du déjeuner et du dîner | `js/reservation.js` |
-| Les couleurs et polices | Les variables CSS au début de `css/style.css` |
+| Les couleurs et polices | Les variables CSS au début de `css/style.css` (`--paper`, `--ink`, `--accent`…) |
 | Le plan d'accès | L'`iframe` Google Maps de `contact.html` |
 
-Les animations respectent le réglage « réduire les animations » du système, et l'écran de chargement ne s'affiche qu'une fois par session.
+Les animations respectent le réglage « réduire les animations » du système. La mention « Projet académique » du pied de page est dans `js/main.js`.
 
 ## Avant une vraie mise en service
 
-Le site est une démonstration. Trois points sont à brancher avant de l'utiliser pour un vrai restaurant :
+Le site est un projet académique. Trois points sont à brancher avant de l'utiliser pour un vrai restaurant :
 
-1. **Paiement de l'acompte** : il est simulé dans `js/reservation.js`. Il faut le relier à un prestataire de paiement (Stripe, CinetPay, PayDunya…) et vérifier le paiement côté serveur, par exemple avec une fonction serverless Vercel.
+1. **Paiement de l'acompte** : il est simulé dans `js/reservation.js`, et l'étape ne demande volontairement aucune donnée bancaire. Il faut rediriger vers la page de paiement d'un prestataire (Stripe, CinetPay, PayDunya…), vérifier le paiement côté serveur, par exemple avec une fonction serverless Vercel, puis retirer les mentions « simulé » des pages.
 2. **Enregistrement des réservations** : rien n'est envoyé ni stocké, et le code de réservation est tiré au hasard dans le navigateur. Les créneaux « complets » sont simulés. Il faut une base de données et une API pour enregistrer les réservations, prévenir le restaurant et calculer les vraies disponibilités.
-3. **Formulaire de contact** : il affiche un message de remerciement sans rien envoyer. On peut le relier à un service d'email (Resend, Formspree…) ou à la même API.
+3. **Formulaire de contact** : il indique qu'il s'agit d'une démonstration et n'envoie rien. On peut le relier à un service d'email (Resend, Formspree…) ou à la même API.
 
 Ces ajouts demanderont des clés d'API, à placer dans les variables d'environnement Vercel et jamais dans le dépôt.
 
@@ -98,4 +99,4 @@ Après chaque mise en ligne :
 - les six onglets de la carte affichent leurs plats et leurs photos ;
 - une réservation va jusqu'à la confirmation et affiche un code ;
 - le menu mobile s'ouvre et se ferme sur un écran étroit ;
-- les polices et les icônes se chargent (sinon, vérifier l'accès à Google Fonts et cdnjs).
+- les polices se chargent (sinon, vérifier l'accès à Google Fonts).
