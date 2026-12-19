@@ -1,197 +1,164 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
+    <title>GoûtAfricain — L'Afrique, à table</title>
+    <meta name="description" content="GoûtAfricain, restaurant de cuisine africaine : une carte de soixante plats et boissons venus de tout le continent, et la réservation de table en ligne.">
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>GoûtAfricain — L'Afrique dans votre assiette</title>
-    <meta name="description" content="Restaurant GoûtAfricain : cuisine africaine authentique. Découvrez notre menu et réservez votre table en ligne.">
-    <link rel="icon" type="image/png" href="images/logo-removebg-preview.png">
+    <meta name="theme-color" content="#F5EFE6">
+    <link rel="icon" type="image/svg+xml" href="images/site/favicon.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600&family=Nunito:wght@600;700;800&family=Pacifico&display=swap" rel="stylesheet">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..600,0..100,0..1;1,9..144,300..600,0..100,0..1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
     <link href="css/style.css" rel="stylesheet">
+    <script>document.documentElement.classList.add('js')</script>
 </head>
 <body data-page="index">
 
 <main>
-    <!-- Hero -->
-    <section class="hero" data-depth-scene>
-        <div class="hero__bg-text" aria-hidden="true" data-depth="-20">AFRICAIN</div>
+    <!-- Ouverture -->
+    <section class="hero">
         <div class="container">
-            <div>
-                <h1 class="split">L'Afrique dans votre <span class="script">assiette</span></h1>
-                <p class="hero__text" data-reveal="up" style="--delay:.5s">Goûtez à l'authenticité de nos plats, préparés avec des ingrédients frais et des recettes traditionnelles pour une expérience culinaire inoubliable.</p>
-                <div class="hero__actions" data-reveal="up" style="--delay:.7s">
-                    <a href="reservation.html" class="btn">Réserver une table <i class="fa fa-arrow-right"></i></a>
-                    <a href="menu.html" class="btn btn--ghost">Voir le menu</a>
+            <div class="hero__grid">
+                <div class="hero__copy">
+                    <span class="kicker" data-reveal>Restaurant · Cuisine du continent</span>
+                    <h1 data-reveal style="--delay:.08s">L'Afrique, <em>à table.</em></h1>
+                    <p class="lead" data-reveal style="--delay:.16s">Du yassa de Dakar au jollof de Lagos, du mafé de Bamako au couscous de Fès : une cuisine de famille, préparée chaque jour avec des produits frais.</p>
+                    <div class="hero__actions" data-reveal style="--delay:.24s">
+                        <a href="reservation.html" class="btn btn--accent">Réserver une table <i data-icon="arrow"></i></a>
+                        <a href="menu.html" class="link">Découvrir la carte</a>
+                    </div>
                 </div>
-                <div class="hero__stats" data-reveal="up" style="--delay:.9s">
-                    <div><strong data-count="50" data-suffix="+">0</strong><span>Plats du continent</span></div>
-                    <div><strong data-count="10">0</strong><span>Ans d'expérience</span></div>
-                    <div><strong data-count="30">0</strong><span>Chefs passionnés</span></div>
-                </div>
+                <figure class="hero__figure" data-reveal style="--delay:.1s">
+                    <img src="images/site/plateau.webp" alt="Grand plateau de plats africains : brochettes, sauces, beignets et frites de patate douce" width="1600" height="1200" fetchpriority="high">
+                    <figcaption><span>Le plateau à partager</span><span>N° 01</span></figcaption>
+                </figure>
             </div>
 
-            <div class="hero__visual">
-                <div class="hero__glow"></div>
-                <div class="hero__ring" data-depth="10"></div>
-                <div class="hero__plate-wrap" data-depth="25">
-                    <img class="hero__plate" src="images/hero.png" alt="Grillades africaines">
-                </div>
-
-
+            <div class="facts" data-reveal>
+                <div><strong class="num">60</strong><span>plats, desserts et boissons à la carte</span></div>
+                <div><strong>12 pays</strong><span>du Maghreb à l'Afrique australe</span></div>
+                <div><strong>3 espaces</strong><span>la salle, la terrasse et un salon privé</span></div>
             </div>
         </div>
     </section>
 
-    <!-- Bandeau -->
-    <div class="marquee" aria-hidden="true">
-        <div class="marquee__track">
-            <span>Poulet Yassa</span><span>Mafé</span><span>Jollof Rice</span><span>Thiéboudienne</span><span>Garba</span><span>Fufu</span><span>Jus de bissap</span><span>Couscous</span>
-            <span>Poulet Yassa</span><span>Mafé</span><span>Jollof Rice</span><span>Thiéboudienne</span><span>Garba</span><span>Fufu</span><span>Jus de bissap</span><span>Couscous</span>
-        </div>
-    </div>
-
-    <!-- Bienvenue -->
-    <section class="section">
-        <div class="container about">
-            <div class="collage">
-                <figure data-reveal="clip"><img src="images/menu/plats_principaux/poulet_yasa.jpg" alt="Poulet Yassa"></figure>
-                <figure data-reveal="clip" style="--delay:.15s"><img src="images/menu/plats_principaux/ragout.jpeg" alt="Ragoût de bœuf"></figure>
-                <figure data-reveal="clip" style="--delay:.3s"><img src="images/about-3.jpg" alt="Notre salle"></figure>
-                <figure data-reveal="clip" style="--delay:.45s"><img src="images/menu/plats_principaux/jollof.jpg" alt="Jollof Rice"></figure>
-                <div class="collage__badge" data-reveal="zoom" style="--delay:.6s">
-                    <svg viewBox="0 0 140 140" aria-hidden="true">
-                        <defs><path id="circle" d="M70,70 m-56,0 a56,56 0 1,1 112,0 a56,56 0 1,1 -112,0"/></defs>
-                        <text><textPath href="#circle">SAVEURS AUTHENTIQUES • DEPUIS 10 ANS •</textPath></text>
-                    </svg>
-                    <div><strong>10</strong>ans</div>
-                </div>
+    <!-- La maison -->
+    <section class="section section--paper2">
+        <div class="container intro">
+            <div class="intro__title">
+                <span class="kicker" data-reveal>La maison</span>
+                <h2 data-reveal>Une cuisine qui <em>voyage</em>, sans se presser.</h2>
             </div>
-            <div>
-                <span class="eyebrow eyebrow--left" data-reveal="up">Bienvenue</span>
-                <h2 class="title" data-reveal="up">Un voyage culinaire <em>unique</em> au cœur de l'Afrique</h2>
-                <p data-reveal="up">Chez GoûtAfricain, nous avons à cœur de vous offrir une expérience gustative unique, avec des recettes authentiques préparées à partir d'ingrédients frais et de qualité. Chaque bouchée vous transporte au cœur des traditions culinaires africaines.</p>
-                <ul class="checklist">
-                    <li data-reveal="left" style="--delay:.1s"><i class="fa fa-check"></i>Des plats authentiques de tout le continent</li>
-                    <li data-reveal="left" style="--delay:.2s"><i class="fa fa-check"></i>Des options pour tous les goûts, végétariennes comprises</li>
-                    <li data-reveal="left" style="--delay:.3s"><i class="fa fa-check"></i>Un service chaleureux et convivial</li>
+            <div class="intro__text">
+                <p class="lead" data-reveal>Chez GoûtAfricain, chaque assiette raconte une région. Les sauces mijotent longtemps, les épices sont dosées à la main, et les recettes viennent de cuisines de famille plutôt que de livres.</p>
+                <ul class="pillars">
+                    <li data-reveal><span class="num">01</span><div><h3>Des recettes d'origine</h3><p>Chaque plat porte le nom de son pays, et on le cuisine comme là-bas.</p></div></li>
+                    <li data-reveal><span class="num">02</span><div><h3>Des produits du jour</h3><p>Légumes, poissons et fruits achetés frais, pour une carte qui suit les saisons.</p></div></li>
+                    <li data-reveal><span class="num">03</span><div><h3>Une place pour chacun</h3><p>Une rubrique entière de plats végétariens, et des portions pensées pour le partage.</p></div></li>
                 </ul>
-                <a href="a_propos.html" class="btn btn--dark" data-reveal="up">En savoir plus <i class="fa fa-arrow-right"></i></a>
+                <p data-reveal style="margin-top:36px"><a href="a_propos.html" class="link">L'histoire de la maison <i data-icon="arrow"></i></a></p>
             </div>
         </div>
     </section>
 
     <!-- Plats signature -->
-    <section class="section section--light">
+    <section class="section">
         <div class="container">
             <div class="section-head">
-                <span class="eyebrow" data-reveal="up">Nos incontournables</span>
-                <h2 class="title" data-reveal="up">Les plats que l'on vient <em>goûter</em></h2>
+                <span class="kicker" data-reveal>À la carte</span>
+                <h2 data-reveal>Les plats que l'on <em>revient</em> goûter.</h2>
+                <p class="muted" data-reveal>Quatre classiques de la carte, servis avec riz, attiéké ou semoule selon la tradition.</p>
             </div>
             <div class="dishes">
-                <a href="menu.html" class="dish" data-tilt data-reveal="up">
-                    <img src="images/menu/plats_principaux/poulet_yasa.jpg" alt="">
-                    <span class="dish__price">30 dt</span>
-                    <div class="dish__body"><span class="dish__origin">Sénégal</span><h3>Poulet Yassa</h3><p>Poulet mariné au citron, oignons et moutarde, accompagné de riz.</p></div>
+                <a href="menu.html" class="dish" data-reveal>
+                    <div class="dish__img"><img src="images/menu/plats_principaux/poulet_yasa.jpg" alt="Poulet yassa" loading="lazy"></div>
+                    <div class="dish__meta"><h3>Poulet yassa</h3><span class="dish__price">30 dt</span></div>
+                    <span class="dish__origin">Sénégal</span>
+                    <p>Poulet mariné au citron, oignons fondants et moutarde.</p>
                 </a>
-                <a href="menu.html" class="dish" data-tilt data-reveal="up" style="--delay:.1s">
-                    <img src="images/menu/plats_principaux/mafe.jpg" alt="">
-                    <span class="dish__price">30 dt</span>
-                    <div class="dish__body"><span class="dish__origin">Mali</span><h3>Mafé</h3><p>Bœuf mijoté dans une sauce épicée à l'arachide, servi avec du riz.</p></div>
+                <a href="menu.html" class="dish" data-reveal style="--delay:.08s">
+                    <div class="dish__img"><img src="images/menu/plats_principaux/mafe.jpg" alt="Mafé de bœuf" loading="lazy"></div>
+                    <div class="dish__meta"><h3>Mafé</h3><span class="dish__price">30 dt</span></div>
+                    <span class="dish__origin">Mali</span>
+                    <p>Bœuf mijoté dans une sauce à l'arachide, doucement épicée.</p>
                 </a>
-                <a href="menu.html" class="dish" data-tilt data-reveal="up" style="--delay:.2s">
-                    <img src="images/menu/plats_principaux/jollof.jpg" alt="">
-                    <span class="dish__price">35 dt</span>
-                    <div class="dish__body"><span class="dish__origin">Nigeria</span><h3>Jollof Rice</h3><p>Riz cuit dans une sauce tomate épicée, avec viande ou poisson.</p></div>
+                <a href="menu.html" class="dish" data-reveal style="--delay:.16s">
+                    <div class="dish__img"><img src="images/menu/plats_principaux/jollof.jpg" alt="Jollof rice" loading="lazy"></div>
+                    <div class="dish__meta"><h3>Jollof rice</h3><span class="dish__price">35 dt</span></div>
+                    <span class="dish__origin">Nigeria</span>
+                    <p>Riz cuit dans une sauce tomate relevée, avec viande ou poisson.</p>
                 </a>
-                <a href="menu.html" class="dish" data-tilt data-reveal="up" style="--delay:.3s">
-                    <img src="images/menu/plats_principaux/gaba.jpg" alt="">
-                    <span class="dish__price">25 dt</span>
-                    <div class="dish__body"><span class="dish__origin">Côte d'Ivoire</span><h3>Garba</h3><p>Attiéké et poisson frit, relevés de piments et d'oignons.</p></div>
+                <a href="menu.html" class="dish" data-reveal style="--delay:.24s">
+                    <div class="dish__img"><img src="images/menu/plats_principaux/gaba.jpg" alt="Garba" loading="lazy"></div>
+                    <div class="dish__meta"><h3>Garba</h3><span class="dish__price">25 dt</span></div>
+                    <span class="dish__origin">Côte d'Ivoire</span>
+                    <p>Attiéké et poisson frit, relevés de piment et d’oignons.</p>
                 </a>
             </div>
-            <div class="center" data-reveal="up"><a href="menu.html" class="btn">Découvrir tout le menu <i class="fa fa-arrow-right"></i></a></div>
+            <div class="dishes-foot" data-reveal>
+                <span class="muted">Plats principaux, végétarien, entrées, desserts, fruits et boissons.</span>
+                <a href="menu.html" class="btn btn--ghost">Voir toute la carte <i data-icon="arrow"></i></a>
+            </div>
         </div>
     </section>
 
-    <!-- Réservation en 3 étapes -->
-    <section class="section section--dark steps-section">
+    <!-- Réservation -->
+    <section class="section section--night">
         <div class="container">
             <div class="section-head">
-                <span class="eyebrow" data-reveal="up">Réservation</span>
-                <h2 class="title" data-reveal="up">Votre table en <em>3 étapes</em></h2>
-                <p data-reveal="up">Réservez en ligne en moins de deux minutes. Un petit acompte garantit votre place et est déduit de l'addition.</p>
+                <span class="kicker" data-reveal>Réservation</span>
+                <h2 data-reveal>Votre table en <em>trois</em> gestes.</h2>
             </div>
             <div class="steps">
-                <div class="step" data-reveal="up"><div class="step__icon"><i class="far fa-calendar-alt"></i><span>1</span></div><h3>Choisissez</h3><p>La date, l'heure, le nombre de convives et l'espace qui vous plaît.</p></div>
-                <div class="step" data-reveal="up" style="--delay:.15s"><div class="step__icon"><i class="far fa-credit-card"></i><span>2</span></div><h3>Confirmez</h3><p>Réglez l'acompte par carte ou mobile money, en toute sécurité.</p></div>
-                <div class="step" data-reveal="up" style="--delay:.3s"><div class="step__icon"><i class="fa fa-utensils"></i><span>3</span></div><h3>Savourez</h3><p>Présentez votre code de réservation à l'accueil, on s'occupe du reste.</p></div>
+                <div class="step" data-reveal><span class="num">01</span><h3>Choisir</h3><p>La date, l'heure, le nombre de convives et l'espace : salle, terrasse ou salon privé.</p></div>
+                <div class="step" data-reveal style="--delay:.08s"><span class="num">02</span><h3>Confirmer</h3><p>Un acompte de 10 dt par personne garde la table, puis se déduit de l'addition.</p></div>
+                <div class="step" data-reveal style="--delay:.16s"><span class="num">03</span><h3>Savourer</h3><p>Un code de réservation vous attend à la fin : il suffit de le donner à l'accueil.</p></div>
             </div>
-            <div class="center" data-reveal="up"><a href="reservation.html" class="btn">Réserver maintenant <i class="fa fa-arrow-right"></i></a></div>
-        </div>
-    </section>
-
-    <!-- Avis clients -->
-    <section class="section section--light">
-        <div class="section-head container">
-            <span class="eyebrow" data-reveal="up">Avis clients</span>
-            <h2 class="title" data-reveal="up">Ils ont <em>adoré</em> l'expérience</h2>
-        </div>
-        <div class="testimonials" data-reveal="up">
-            <div class="testimonials__track">
-                <!-- Les avis sont dupliqués pour un défilement continu -->
-                <article class="review"><div class="review__stars">★★★★★</div><p>Service excellent ! Le personnel est très accueillant et professionnel. Je recommande vivement.</p><div class="review__author"><img src="images/IMG-20230812-WA0019.jpg" alt=""><div><strong>Moussa Sani</strong><span>Entrepreneur</span></div></div></article>
-                <article class="review"><div class="review__stars">★★★★★</div><p>Une expérience formidable, des produits de qualité et un service impeccable !</p><div class="review__author"><img src="images/IMG-20230731-WA0033_1.jpg" alt=""><div><strong>Maimouna Lawali</strong><span>Designer</span></div></div></article>
-                <article class="review"><div class="review__stars">★★★★☆</div><p>Très satisfait de mon expérience, je reviendrai sans hésiter..</p><div class="review__author"><img src="images/Snapchat-262776498.jpg" alt=""><div><strong>Anas Hamissou</strong><span>Étudiant</span></div></div></article>
-                <article class="review" aria-hidden="true"><div class="review__stars">★★★★★</div><p>Service excellent ! Le personnel est très accueillant et professionnel. Je recommande vivement.</p><div class="review__author"><img src="images/IMG-20230812-WA0019.jpg" alt=""><div><strong>Moussa Sani</strong><span>Entrepreneur</span></div></div></article>
-                <article class="review" aria-hidden="true"><div class="review__stars">★★★★★</div><p>Une expérience formidable, des produits de qualité et un service impeccable !</p><div class="review__author"><img src="images/IMG-20230731-WA0033_1.jpg" alt=""><div><strong>Maimouna Lawali</strong><span>Designer</span></div></div></article>
-                <article class="review" aria-hidden="true"><div class="review__stars">★★★★☆</div><p>Très satisfait de mon expérience, je reviendrai sans hésiter..</p><div class="review__author"><img src="images/Snapchat-262776498.jpg" alt=""><div><strong>Anas Hamissou</strong><span>Étudiant</span></div></div></article>
+            <div class="steps-foot" data-reveal>
+                <p class="demo-note"><i data-icon="info"></i><span>Projet académique : la réservation fonctionne de bout en bout, mais l'acompte est simulé. Aucun paiement n'est demandé ni débité.</span></p>
+                <a href="reservation.html" class="btn btn--light">Réserver une table <i data-icon="arrow"></i></a>
             </div>
         </div>
     </section>
 
-    <!-- FAQ -->
-    <section class="section" id="faq">
+    <!-- Questions -->
+    <section class="section">
+        <div class="container faq-wrap">
+            <div>
+                <span class="kicker" data-reveal>Questions</span>
+                <h2 data-reveal>Bon à <em>savoir</em>.</h2>
+            </div>
+            <div class="faq" data-reveal>
+                <details>
+                    <summary>Pourquoi un acompte à la réservation ?<span class="plus" aria-hidden="true"></span></summary>
+                    <p>L'acompte de 10 dt par personne garantit votre table. Il est entièrement déduit de l'addition le jour de votre venue. Sur ce site de démonstration, il est simulé.</p>
+                </details>
+                <details>
+                    <summary>Puis-je modifier ou annuler ma réservation ?<span class="plus" aria-hidden="true"></span></summary>
+                    <p>Oui, jusqu'à 24 heures avant, en appelant le restaurant avec votre code de réservation. L'acompte est alors remboursé.</p>
+                </details>
+                <details>
+                    <summary>Proposez-vous des plats végétariens ?<span class="plus" aria-hidden="true"></span></summary>
+                    <p>Toute une rubrique de la carte leur est consacrée : riz aux légumes, ndolé, tajine, curry au lait de coco et d'autres encore.</p>
+                </details>
+                <details>
+                    <summary>Peut-on privatiser un espace ?<span class="plus" aria-hidden="true"></span></summary>
+                    <p>Le salon privé accueille anniversaires, repas d'affaires et fêtes de famille. Choisissez « Salon privé » en réservant.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fin -->
+    <section class="closing">
+        <div class="closing__bg"><img src="images/site/sauce.webp" alt="" loading="lazy"></div>
         <div class="container">
-            <div class="section-head">
-                <span class="eyebrow" data-reveal="up">FAQ</span>
-                <h2 class="title" data-reveal="up">Questions <em>fréquentes</em></h2>
+            <div>
+                <h2 data-reveal>Une table vous <em>attend</em> ce soir.</h2>
+                <p data-reveal>Le dîner est servi à partir de 19 heures, tous les jours.</p>
             </div>
-            <div class="faq">
-                <div class="faq__item" data-reveal="up">
-                    <button class="faq__q">Pourquoi un acompte à la réservation ?<i class="fa fa-plus"></i></button>
-                    <div class="faq__a"><div><p>L'acompte de 10 dt par personne garantit votre table. Il est entièrement déduit de votre addition le jour J.</p></div></div>
-                </div>
-                <div class="faq__item" data-reveal="up" style="--delay:.1s">
-                    <button class="faq__q">Puis-je modifier ou annuler ma réservation ?<i class="fa fa-plus"></i></button>
-                    <div class="faq__a"><div><p>Oui. Contactez-nous au +227 96931275 au moins 24 h à l'avance avec votre code de réservation : l'acompte vous est alors remboursé.</p></div></div>
-                </div>
-                <div class="faq__item" data-reveal="up" style="--delay:.2s">
-                    <button class="faq__q">Quels moyens de paiement acceptez-vous ?<i class="fa fa-plus"></i></button>
-                    <div class="faq__a"><div><p>Pour l'acompte en ligne : carte bancaire ou mobile money. Au restaurant : espèces, carte bancaire et mobile money.</p></div></div>
-                </div>
-                <div class="faq__item" data-reveal="up" style="--delay:.3s">
-                    <button class="faq__q">Proposez-vous des plats végétariens ?<i class="fa fa-plus"></i></button>
-                    <div class="faq__a"><div><p>Absolument ! Notre carte comprend une sélection complète de plats végétariens venus de tout le continent.</p></div></div>
-                </div>
-                <div class="faq__item" data-reveal="up" style="--delay:.4s">
-                    <button class="faq__q">Organisez-vous des événements privés ?<i class="fa fa-plus"></i></button>
-                    <div class="faq__a"><div><p>Oui, notre salon privé accueille anniversaires, repas d'affaires et célébrations. Choisissez « Salon privé » lors de la réservation ou contactez-nous.</p></div></div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- CTA -->
-    <section class="cta">
-        <div class="cta__bg" data-parallax="-0.25"></div>
-        <div class="container">
-            <span class="eyebrow" data-reveal="up">Ce soir ?</span>
-            <h2 class="split" data-reveal="up">Une table vous attend</h2>
-            <p data-reveal="up">Réservez maintenant et laissez-vous emporter par les saveurs de l'Afrique.</p>
-            <a href="reservation.html" class="btn" data-reveal="up">Réserver ma table <i class="fa fa-arrow-right"></i></a>
+            <a href="reservation.html" class="btn btn--light" data-reveal>Réserver une table <i data-icon="arrow"></i></a>
         </div>
     </section>
 </main>

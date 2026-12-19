@@ -6,7 +6,7 @@
 
 const MENU = [
     {
-        id: 'plats', label: 'Plats principaux', icon: 'fa-utensils', dir: 'images/menu/plats_principaux/',
+        id: 'plats', label: 'Plats principaux', dir: 'images/menu/plats_principaux/',
         items: [
             ['poulet_yasa.jpg', 'Poulet Yassa', 'Sénégal', 30, "Poulet mariné dans une sauce à base de citron, d'oignons et de moutarde, accompagné de riz"],
             ['res3.jpg', 'Thiéboudienne', 'Sénégal', 25, 'Riz accompagné de poisson, légumes et sauce tomate épicée, plat traditionnel sénégalais'],
@@ -21,7 +21,7 @@ const MENU = [
         ],
     },
     {
-        id: 'vege', label: 'Végétarien', icon: 'fa-leaf', dir: 'images/menu/plats_vegetariens/',
+        id: 'vege', label: 'Végétarien', dir: 'images/menu/plats_vegetariens/',
         items: [
             ['legume.jpg', 'Riz aux légumes', 'Sénégal', 22, 'Riz cuit avec un assortiment de légumes de saison'],
             ['yam.jpg', 'Yam frit', 'Nigeria', 20, 'Patates douces frites, servies avec une sauce épicée'],
@@ -36,7 +36,7 @@ const MENU = [
         ],
     },
     {
-        id: 'entrees', label: 'Entrées', icon: 'fa-pepper-hot', dir: 'images/menu/entrées/',
+        id: 'entrees', label: 'Entrées', dir: 'images/menu/entrées/',
         items: [
             ['samosa.jpg', 'Samosas', "Afrique de l'Ouest", 15, 'Pâtisseries frites farcies avec un mélange de légumes ou de viande hachée épicée'],
             ['soupeivoir.jpeg', 'Soupe de poisson', "Côte d'Ivoire", 30, 'Soupe épicée de poisson servie avec du riz ou du pain'],
@@ -51,7 +51,7 @@ const MENU = [
         ],
     },
     {
-        id: 'desserts', label: 'Desserts', icon: 'fa-birthday-cake', dir: 'images/menu/entrées/',
+        id: 'desserts', label: 'Desserts', dir: 'images/menu/entrées/',
         items: [
             ['tarte.jpeg', 'Tarte à la noix de coco', "Côte d'Ivoire", 40, "Pâte sablée garnie d'une crème à la noix de coco sucrée"],
             ['manioc.webp', 'Gâteau au manioc', "Côte d'Ivoire", 30, 'Gâteau moelleux préparé avec de la farine de manioc'],
@@ -66,7 +66,7 @@ const MENU = [
         ],
     },
     {
-        id: 'fruits', label: 'Fruits', icon: 'fa-apple-alt', dir: 'images/menu/boissons/',
+        id: 'fruits', label: 'Fruits', dir: 'images/menu/boissons/',
         items: [
             ['mangue.jpg', 'Mangue', 'Fruit frais', 15, 'Délicieusement sucrée et juteuse, riche en vitamines A et C'],
             ['pasteque.jpg', 'Pastèque', 'Fruit frais', 20, "Composée à 92 % d'eau, parfaite pour se rafraîchir"],
@@ -83,7 +83,7 @@ const MENU = [
         ],
     },
     {
-        id: 'boissons', label: 'Boissons', icon: 'fa-cocktail', dir: 'images/menu/boissons/',
+        id: 'boissons', label: 'Boissons', dir: 'images/menu/boissons/',
         items: [
             ['bissap.jpeg', 'Jus de bissap', 'Sénégal', 40, "Jus à base de fleurs d'hibiscus, sucré et rafraîchissant"],
             ['coteivor.jpeg', 'Gnamakoudji', "Côte d'Ivoire", 30, 'Boisson au gingembre, sucre et citron'],
@@ -99,10 +99,12 @@ const MENU = [
 
 const tabs = document.querySelector('.tabs');
 const grid = document.querySelector('.menu-grid');
+const heading = document.querySelector('#menu-heading');
+const count = document.querySelector('#menu-count');
 
 tabs.innerHTML = MENU.map((cat, i) =>
-    `<button class="tab${i === 0 ? ' is-active' : ''}" data-id="${cat.id}"><i class="fa ${cat.icon}"></i>${cat.label}</button>`
-).join('') + '<span class="tabs__pill"></span>';
+    `<button class="tab${i === 0 ? ' is-active' : ''}" role="tab" aria-selected="${i === 0}" data-id="${cat.id}">${cat.label}<sup>${cat.items.length}</sup></button>`
+).join('') + '<span class="tabs__pill" aria-hidden="true"></span>';
 
 const pill = tabs.querySelector('.tabs__pill');
 
@@ -113,11 +115,13 @@ function movePill(tab) {
 
 function showCategory(id) {
     const cat = MENU.find(c => c.id === id);
+    heading.textContent = cat.label;
+    count.textContent = `${cat.items.length} recettes`;
     grid.innerHTML = cat.items.map(([img, name, origin, price, desc], i) => `
         <article class="menu-item" style="--i:${i}">
             <div class="menu-item__img"><img src="${cat.dir}${img}" alt="${name}" loading="lazy"></div>
-            <div class="menu-item__body">
-                <div class="menu-item__head"><h3>${name}</h3><span class="dots"></span><span class="menu-item__price">${price} dt</span></div>
+            <div>
+                <div class="menu-item__head"><h3>${name}</h3><span class="dots" aria-hidden="true"></span><span class="menu-item__price">${price} dt</span></div>
                 <span class="menu-item__origin">${origin}</span>
                 <p>${desc}</p>
             </div>
@@ -127,14 +131,20 @@ function showCategory(id) {
 tabs.addEventListener('click', e => {
     const tab = e.target.closest('.tab');
     if (!tab || tab.classList.contains('is-active')) return;
-    tabs.querySelector('.is-active').classList.remove('is-active');
+    const current = tabs.querySelector('.is-active');
+    current.classList.remove('is-active');
+    current.setAttribute('aria-selected', 'false');
     tab.classList.add('is-active');
+    tab.setAttribute('aria-selected', 'true');
     movePill(tab);
     tab.scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'smooth' });
     showCategory(tab.dataset.id);
+    const top = document.querySelector('.menu-section').getBoundingClientRect().top;
+    if (top < 0) document.querySelector('.menu-section').scrollIntoView({ behavior: 'smooth' });
 });
 
 showCategory(MENU[0].id);
-addEventListener('load', () => movePill(tabs.querySelector('.is-active')));
-addEventListener('resize', () => movePill(tabs.querySelector('.is-active')));
-document.fonts.ready.then(() => movePill(tabs.querySelector('.is-active')));
+const placePill = () => movePill(tabs.querySelector('.is-active'));
+addEventListener('load', placePill);
+addEventListener('resize', placePill);
+document.fonts.ready.then(placePill);

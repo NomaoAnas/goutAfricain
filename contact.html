@@ -1,53 +1,60 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
+    <title>Contact — GoûtAfricain</title>
+    <meta name="description" content="Adresse, téléphone et horaires de GoûtAfricain, et formulaire de contact.">
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Contact — GoûtAfricain</title>
-    <meta name="description" content="Contactez le restaurant GoûtAfricain : réservation, informations générales, plan d'accès.">
-    <link rel="icon" type="image/png" href="images/logo-removebg-preview.png">
+    <meta name="theme-color" content="#F5EFE6">
+    <link rel="icon" type="image/svg+xml" href="images/site/favicon.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600&family=Nunito:wght@600;700;800&family=Pacifico&display=swap" rel="stylesheet">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..600,0..100,0..1;1,9..144,300..600,0..100,0..1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
     <link href="css/style.css" rel="stylesheet">
+    <script>document.documentElement.classList.add('js')</script>
 </head>
 <body data-page="contact">
 
 <main>
-    <section class="page-hero">
-        <div class="page-hero__bg" style="background-image:url(images/about-2.jpg)"></div>
+    <section class="page-head">
         <div class="container">
-            <span class="eyebrow" data-reveal="up">Contact</span>
-            <h1 class="split">Nous sommes là pour vous</h1>
-            <div class="breadcrumb" data-reveal="up"><a href="index.html">Accueil</a>/<span>Contact</span></div>
+            <span class="kicker" data-reveal>Contact</span>
+            <h1 data-reveal style="--delay:.08s">Passez nous <em>voir</em>.</h1>
+            <p class="lead" data-reveal style="--delay:.16s">Pour une table, un événement ou une question sur la carte, appelez-nous ou laissez un message.</p>
         </div>
     </section>
 
-    <section class="section">
-        <div class="container">
-            <div class="contact-cards">
-                <div class="contact-card" data-reveal="up"><i class="far fa-calendar-check"></i><h3>Réservation</h3><a href="reservation.html">Réserver en ligne</a><br><span>reservGoûtAfricain@gmail.com</span></div>
-                <div class="contact-card" data-reveal="up" style="--delay:.1s"><i class="far fa-envelope"></i><h3>Général</h3><span>infoGoûtAfricain@gmail.com</span></div>
-                <div class="contact-card" data-reveal="up" style="--delay:.2s"><i class="fa fa-phone-alt"></i><h3>Téléphone</h3><a href="tel:+22796931275">+227 96931275</a></div>
-            </div>
-
-            <div class="contact">
-                <div class="map" data-reveal="left">
+    <section class="section section--top0">
+        <div class="container contact">
+            <div data-reveal>
+                <ul class="info">
+                    <li><span class="k">Adresse</span><span class="v">Randa Bakwai<br>Zinder, Niger</span></li>
+                    <li><span class="k">Téléphone</span><a class="v" href="tel:+22796931275">+227 96 93 12 75</a></li>
+                    <li><span class="k">Horaires</span>
+                        <div class="v hours">
+                            <div><span>Lundi – vendredi</span><span class="num">12h – 23h</span></div>
+                            <div><span>Samedi</span><span class="num">12h – 00h</span></div>
+                            <div><span>Dimanche</span><span class="num">12h – 22h</span></div>
+                        </div>
+                    </li>
+                    <li><span class="k">Réserver</span><a class="v link" href="reservation.html">Réserver en ligne</a></li>
+                </ul>
+                <div class="map">
                     <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d3237.5004120522085!2d10.80875772229028!3d35.76308225816928!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sfr!2stn!4v1734156370772!5m2!1sfr!2stn" loading="lazy" title="Plan d'accès"></iframe>
                 </div>
-                <form id="contact-form" data-reveal="right">
-                    <span class="eyebrow eyebrow--left">Écrivez-nous</span>
-                    <h2 class="title">Envoyez-nous un <em>message</em></h2>
-                    <div class="form-grid">
-                        <div class="field"><input id="c-name" placeholder=" " required><label for="c-name">Nom complet</label></div>
-                        <div class="field"><input id="c-email" type="email" placeholder=" " required><label for="c-email">E-mail</label></div>
-                        <div class="field full"><input id="c-subject" placeholder=" " required><label for="c-subject">Sujet</label></div>
-                        <div class="field full"><textarea id="c-message" placeholder=" " required></textarea><label for="c-message">Message</label></div>
-                        <div class="full"><button class="btn">Envoyer <i class="fa fa-paper-plane"></i></button></div>
-                    </div>
-                </form>
             </div>
+
+            <form id="contact-form" class="contact-form" data-reveal style="--delay:.08s">
+                <h2>Écrivez-nous</h2>
+                <p>Démonstration : le formulaire fonctionne, mais aucun message n'est envoyé.</p>
+                <div class="form-grid">
+                    <div class="field"><input id="c-name" placeholder=" " autocomplete="name" required><label for="c-name">Nom complet</label></div>
+                    <div class="field"><input id="c-email" type="email" placeholder=" " autocomplete="email" required><label for="c-email">E-mail</label></div>
+                    <div class="field full"><input id="c-subject" placeholder=" " required><label for="c-subject">Sujet</label></div>
+                    <div class="field full"><textarea id="c-message" placeholder=" " required></textarea><label for="c-message">Message</label></div>
+                    <div class="full"><button class="btn">Envoyer <i data-icon="arrow"></i></button></div>
+                </div>
+            </form>
         </div>
     </section>
 </main>

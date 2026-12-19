@@ -1,94 +1,81 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
+    <title>La maison — GoûtAfricain</title>
+    <meta name="description" content="L'histoire de GoûtAfricain, restaurant de cuisine africaine, et le projet académique derrière ce site.">
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>À propos — GoûtAfricain</title>
-    <meta name="description" content="L'histoire de GoûtAfricain, nos valeurs et notre équipe de chefs.">
-    <link rel="icon" type="image/png" href="images/logo-removebg-preview.png">
+    <meta name="theme-color" content="#F5EFE6">
+    <link rel="icon" type="image/svg+xml" href="images/site/favicon.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600&family=Nunito:wght@600;700;800&family=Pacifico&display=swap" rel="stylesheet">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..600,0..100,0..1;1,9..144,300..600,0..100,0..1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
     <link href="css/style.css" rel="stylesheet">
+    <script>document.documentElement.classList.add('js')</script>
 </head>
 <body data-page="a_propos">
 
 <main>
-    <section class="page-hero">
-        <div class="page-hero__bg" style="background-image:url(images/about-1.jpg)"></div>
+    <section class="page-head">
         <div class="container">
-            <span class="eyebrow" data-reveal="up">Notre histoire</span>
-            <h1 class="split">À propos de nous</h1>
-            <div class="breadcrumb" data-reveal="up"><a href="index.html">Accueil</a>/<span>À propos</span></div>
+            <span class="kicker" data-reveal>La maison</span>
+            <h1 data-reveal style="--delay:.08s">Une table pour <em>tout</em> le continent.</h1>
+            <p class="lead" data-reveal style="--delay:.16s">GoûtAfricain est né d'une envie simple : réunir à la même table les cuisines que l'on aime, de Dakar à Addis-Abeba.</p>
         </div>
     </section>
 
-    <!-- Histoire -->
+    <div class="container" data-reveal>
+        <div class="banner"><img src="images/site/cuisine.webp" alt="Une cheffe en tenue blanche dans la cuisine du restaurant" width="1600" height="956"></div>
+    </div>
+
     <section class="section">
-        <div class="container about">
-            <div class="collage">
-                <figure data-reveal="clip"><img src="images/menu/plats_principaux/poulet_yasa.jpg" alt=""></figure>
-                <figure data-reveal="clip" style="--delay:.15s"><img src="images/menu/plats_principaux/ragout.jpeg" alt=""></figure>
-                <figure data-reveal="clip" style="--delay:.3s"><img src="images/about-3.jpg" alt=""></figure>
-                <figure data-reveal="clip" style="--delay:.45s"><img src="images/menu/plats_principaux/jollof.jpg" alt=""></figure>
-            </div>
+        <div class="container story">
+            <div class="story__img" data-reveal><img src="images/site/tajine.webp" alt="Tajine de légumes dans son plat en terre" loading="lazy"></div>
             <div>
-                <span class="eyebrow eyebrow--left" data-reveal="up">Bienvenue chez</span>
-                <h2 class="title" data-reveal="up">Goût<em>Africain</em>, une célébration des saveurs</h2>
-                <p data-reveal="up">GoûtAfricain, c'est avant tout une célébration des saveurs africaines. Nous proposons des plats authentiques, préparés avec des ingrédients frais et locaux, pour vous offrir une expérience culinaire unique.</p>
-                <p data-reveal="up" style="margin:16px 0 34px">Chaque repas est une invitation à découvrir la richesse gastronomique de notre continent. Merci de nous faire confiance et de partager cette aventure avec nous.</p>
-                <div class="stats" data-reveal="up">
-                    <div class="stat"><strong data-count="10">0</strong><span>Ans d'expérience</span></div>
-                    <div class="stat"><strong data-count="30">0</strong><span>Chefs cuisiniers</span></div>
-                    <div class="stat"><strong data-count="15">0</strong><span>Pays à la carte</span></div>
-                </div>
-                <a href="reservation.html" class="btn btn--dark" data-reveal="up">Réserver une table <i class="fa fa-arrow-right"></i></a>
+                <span class="kicker" data-reveal>Notre histoire</span>
+                <h2 data-reveal>Une célébration des <em>saveurs</em>.</h2>
+                <p class="lead" data-reveal>Chaque repas est une invitation à découvrir la richesse des cuisines africaines, préparées avec des ingrédients frais et locaux.</p>
+                <p data-reveal>La carte rassemble des plats du Sénégal, du Mali, du Nigeria, de Côte d'Ivoire, du Cameroun, du Maghreb et de l'Afrique de l'Est. On y vient pour un plat que l'on connaît, et l'on repart avec l'envie d'en goûter un autre.</p>
+                <p data-reveal style="margin-top:32px"><a href="menu.html" class="link">Parcourir la carte <i data-icon="arrow"></i></a></p>
             </div>
         </div>
     </section>
 
-    <!-- Valeurs -->
-    <section class="section section--light">
+    <section class="section section--paper2">
         <div class="container">
             <div class="section-head">
-                <span class="eyebrow" data-reveal="up">Ce qui nous anime</span>
-                <h2 class="title" data-reveal="up">Une expérience <em>sur mesure</em></h2>
+                <span class="kicker" data-reveal>Ce qui nous anime</span>
+                <h2 data-reveal>Trois <em>engagements</em>.</h2>
             </div>
             <div class="values">
-                <div class="value" data-reveal="up"><span class="value__num">01</span><i class="fa fa-user-tie"></i><h3>Master Chefs</h3><p>Des experts en cuisine africaine et internationale, passionnés par leur métier.</p></div>
-                <div class="value" data-reveal="up" style="--delay:.1s"><span class="value__num">02</span><i class="fa fa-globe-africa"></i><h3>Saveurs du continent</h3><p>Des recettes venues du Sénégal, du Nigeria, du Maroc, de l'Éthiopie et bien plus.</p></div>
-                <div class="value" data-reveal="up" style="--delay:.2s"><span class="value__num">03</span><i class="fa fa-seedling"></i><h3>Ingrédients frais</h3><p>Des produits frais et locaux, sélectionnés chaque jour pour leur qualité.</p></div>
-                <div class="value" data-reveal="up"><span class="value__num">04</span><i class="fa fa-concierge-bell"></i><h3>Plats sur mesure</h3><p>Des plats adaptés à vos envies, vos allergies et vos régimes alimentaires.</p></div>
-                <div class="value" data-reveal="up" style="--delay:.1s"><span class="value__num">05</span><i class="fa fa-glass-cheers"></i><h3>Événements privés</h3><p>Notre salon privé et notre service traiteur pour vos plus beaux moments.</p></div>
-                <div class="value" data-reveal="up" style="--delay:.2s"><span class="value__num">06</span><i class="fa fa-tags"></i><h3>Offres spéciales</h3><p>Des plats du jour et des menus de saison à découvrir régulièrement.</p></div>
+                <div class="value" data-reveal><span class="num">01</span><h3>Le goût d'origine</h3><p>Des recettes fidèles à leur pays, avec les épices et les accompagnements de la tradition.</p></div>
+                <div class="value" data-reveal style="--delay:.08s"><span class="num">02</span><h3>Le produit frais</h3><p>Des légumes, poissons et fruits choisis chaque jour, et une carte qui suit les saisons.</p></div>
+                <div class="value" data-reveal style="--delay:.16s"><span class="num">03</span><h3>Le partage</h3><p>Des plats faits pour être posés au milieu de la table, et un salon privé pour les grandes occasions.</p></div>
             </div>
         </div>
     </section>
 
-    <!-- Équipe -->
     <section class="section">
         <div class="container">
-            <div class="section-head">
-                <span class="eyebrow" data-reveal="up">L'équipe</span>
-                <h2 class="title" data-reveal="up">Nos chefs <em>cuisiniers</em></h2>
-            </div>
-            <div class="team">
-                <article class="chef" data-reveal="up"><img src="images/chef1.jpg" alt="Aboubacar Sidik"><div class="chef__info"><h3>Aboubacar Sidik</h3><span>Sous-Chef</span><p>Passionné par la cuisine française, il maîtrise les techniques de cuisson avec 5 ans d'expérience.</p></div></article>
-                <article class="chef" data-reveal="up" style="--delay:.1s"><img src="images/chef2.avif" alt="Fatima Ali"><div class="chef__info"><h3>Fatima Ali</h3><span>Cheffe Pâtissière</span><p>Experte pâtissière, elle crée des desserts innovants qui émerveillent les convives.</p></div></article>
-                <article class="chef" data-reveal="up" style="--delay:.2s"><img src="images/chef3.jpg" alt="Sahar Ezzine"><div class="chef__info"><h3>Sahar Ezzine</h3><span>Cheffe de Cuisine</span><p>Passionnée de gastronomie méditerranéenne, elle apporte des saveurs authentiques et une cuisine saine.</p></div></article>
-                <article class="chef" data-reveal="up" style="--delay:.3s"><img src="images/chef4.avif" alt="Malek Arfaoui"><div class="chef__info"><h3>Malek Arfaoui</h3><span>Cheffe Exécutive</span><p>Formée en cuisine asiatique et française, elle supervise la cuisine avec attention et passion.</p></div></article>
+            <div class="academic" data-reveal>
+                <span class="badge">Projet académique</span>
+                <div>
+                    <h3>À propos de ce site</h3>
+                    <p>GoûtAfricain est un projet réalisé en deuxième année d'études par Hamissou Nomao Anas, puis repris et redessiné. Le restaurant, sa carte et ses horaires servent de cadre à l'exercice.</p>
+                    <p>La réservation fonctionne de bout en bout dans le navigateur, mais rien n'est enregistré : l'acompte est simulé et le formulaire de contact n'envoie aucun message.</p>
+                </div>
             </div>
         </div>
     </section>
 
-    <section class="cta">
-        <div class="cta__bg" data-parallax="-0.25"></div>
+    <section class="closing">
+        <div class="closing__bg"><img src="images/site/plateau.webp" alt="" loading="lazy"></div>
         <div class="container">
-            <span class="eyebrow" data-reveal="up">Une question ?</span>
-            <h2 class="split" data-reveal="up">Nous sommes à votre écoute</h2>
-            <p data-reveal="up">Pour toute demande ou assistance, notre équipe vous répond rapidement.</p>
-            <a href="contact.html" class="btn" data-reveal="up">Contactez-nous <i class="fa fa-arrow-right"></i></a>
+            <div>
+                <h2 data-reveal>Le plus simple, c'est de <em>goûter</em>.</h2>
+                <p data-reveal>Réservez une table pour ce soir ou un autre jour.</p>
+            </div>
+            <a href="reservation.html" class="btn btn--light" data-reveal>Réserver une table <i data-icon="arrow"></i></a>
         </div>
     </section>
 </main>

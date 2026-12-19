@@ -1,43 +1,51 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
+    <title>La carte — GoûtAfricain</title>
+    <meta name="description" content="La carte de GoûtAfricain : plats principaux, végétarien, entrées, desserts, fruits et boissons de tout le continent africain.">
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Menu — GoûtAfricain</title>
-    <meta name="description" content="La carte de GoûtAfricain : plats principaux, végétariens, entrées, desserts, fruits et boissons d'Afrique.">
-    <link rel="icon" type="image/png" href="images/logo-removebg-preview.png">
+    <meta name="theme-color" content="#F5EFE6">
+    <link rel="icon" type="image/svg+xml" href="images/site/favicon.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600&family=Nunito:wght@600;700;800&family=Pacifico&display=swap" rel="stylesheet">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..600,0..100,0..1;1,9..144,300..600,0..100,0..1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
     <link href="css/style.css" rel="stylesheet">
+    <script>document.documentElement.classList.add('js')</script>
 </head>
 <body data-page="menu">
 
 <main>
-    <section class="page-hero">
-        <div class="page-hero__bg" style="background-image:url(images/afrique.png)"></div>
+    <section class="page-head">
         <div class="container">
-            <span class="eyebrow" data-reveal="up">Notre carte</span>
-            <h1 class="split">Les saveurs de tout un continent</h1>
-            <div class="breadcrumb" data-reveal="up"><a href="index.html">Accueil</a>/<span>Menu</span></div>
+            <span class="kicker" data-reveal>La carte</span>
+            <h1 data-reveal style="--delay:.08s">Les saveurs de tout un <em>continent</em>.</h1>
+            <p class="lead" data-reveal style="--delay:.16s">Six rubriques et une soixantaine de recettes. Chaque plat indique son pays ou sa région d'origine.</p>
         </div>
     </section>
 
-    <section class="section section--light">
+    <div class="menu-nav">
         <div class="container">
-            <div class="tabs" role="tablist"></div>
-            <div class="menu-grid"></div>
+            <div class="tabs" role="tablist" aria-label="Rubriques de la carte"></div>
+        </div>
+    </div>
+
+    <section class="menu-section">
+        <div class="container">
+            <div class="menu-title"><h2 id="menu-heading"></h2><span id="menu-count"></span></div>
+            <div class="menu-grid" role="tabpanel" aria-labelledby="menu-heading"></div>
+            <p class="menu-note">Prix en dinars tunisiens (dt). Signalez vos allergies en réservant : la cuisine adapte volontiers les plats.</p>
         </div>
     </section>
 
-    <section class="cta">
-        <div class="cta__bg" data-parallax="-0.25"></div>
+    <section class="closing">
+        <div class="closing__bg"><img src="images/site/jollof.webp" alt="" loading="lazy"></div>
         <div class="container">
-            <span class="eyebrow" data-reveal="up">L'eau à la bouche ?</span>
-            <h2 class="split" data-reveal="up">Venez les goûter sur place</h2>
-            <p data-reveal="up">Réservez votre table en quelques clics, nous préparons le reste.</p>
-            <a href="reservation.html" class="btn" data-reveal="up">Réserver une table <i class="fa fa-arrow-right"></i></a>
+            <div>
+                <h2 data-reveal>Venez les goûter <em>sur place</em>.</h2>
+                <p data-reveal>Réservez en deux minutes, nous préparons le reste.</p>
+            </div>
+            <a href="reservation.html" class="btn btn--light" data-reveal>Réserver une table <i data-icon="arrow"></i></a>
         </div>
     </section>
 </main>
