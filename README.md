@@ -4,7 +4,7 @@
 
 Site vitrine d'un restaurant de cuisine africaine : la carte de plats venus de tout le continent, l'histoire de la maison, et une réservation de table en ligne en quelques étapes, avec acompte.
 
-Projet personnel, conçu et développé par **Hamissou Nomao Anas** · Site en ligne : [gout-africain.vercel.app](https://gout-africain.vercel.app)
+Projet académique réalisé en deuxième année, conçu et développé par **Hamissou Nomao Anas** · Site en ligne : [gout-africain.vercel.app](https://gout-africain.vercel.app)
 
 ![Page d'accueil de GoûtAfricain](docs/captures/accueil.jpg)
 
@@ -25,7 +25,7 @@ Projet personnel, conçu et développé par **Hamissou Nomao Anas** · Site en l
 - **Animations** soignées (titres, parallaxe, compteurs), qui se coupent si le visiteur préfère réduire les animations
 - **Responsive** : du téléphone au grand écran
 
-Le paiement de l'acompte est simulé dans le navigateur : c'est un site de démonstration.
+Le paiement de l'acompte est simulé dans le navigateur : c'est un projet académique, pas un vrai restaurant en ligne.
 
 ## Stack technique
 

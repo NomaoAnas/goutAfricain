@@ -235,17 +235,7 @@ h1, h2, h3, h4, h5 { font-family: var(--font-title); color: var(--dark); line-he
 }
 @keyframes bob { 50% { transform: translateY(-14px); } }
 
-/* ---------- Bandeau défilant ---------- */
-.marquee {
-    position: relative; z-index: 2;
-    background: var(--primary); color: var(--dark);
-    padding: 20px 0; overflow: hidden;
-    transform: rotate(-2deg) scale(1.05); margin-top: -40px;
-    box-shadow: 0 20px 40px -20px rgba(254, 161, 22, .6);
-}
-.marquee__track { display: flex; width: max-content; animation: marquee 35s linear infinite; }
-.marquee__track span { font-family: var(--font-title); font-weight: 800; font-size: clamp(1.2rem, 2.5vw, 1.8rem); white-space: nowrap; padding: 0 28px; display: flex; align-items: center; gap: 56px; }
-.marquee__track span::after { content: "✦"; font-size: .8em; }
+/* ---------- Défilement continu (avis clients) ---------- */
 @keyframes marquee { to { transform: translateX(-50%); } }
 
 /* ---------- Page hero (pages internes) ---------- */
